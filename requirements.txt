@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn>=0.29
+httpx[socks]>=0.27
+tzdata>=2025.1
+zeep>=4.3,<6
+requests[socks]>=2.32
+pypdf>=5.0
